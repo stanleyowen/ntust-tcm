@@ -11,6 +11,10 @@ import MKTypography from "components/MKTypography";
 
 import Chip from "assets/images/chip.webp";
 
+// Images
+import ancientNeedles from "assets/images/nine-ancient-needles.jpg";
+import metalNeedles from "assets/images/metal-acupuncture-needles.jpg";
+
 function Features() {
   return (
     <BaseLayout
@@ -78,8 +82,8 @@ function Features() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://www.researchgate.net/publication/284428975/figure/fig10/AS:669000073760778@1536513455753/Bronze-sewing-needles-for-sails.ppm"
-              alt="Traditional Chinese Medicine"
+              src={ancientNeedles}
+              alt="17th-century Chinese woodblock illustration of the nine ancient acupuncture needles"
               borderRadius="lg"
               sx={{
                 objectFit: "cover",
@@ -131,8 +135,8 @@ function Features() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://image.made-in-china.com/365f3j00HQDbZcoqYtgv/Full-Gold-Plated-Acupuncture-Needles-Aluminum-Foil-Packaging-100PCS-Box.webp"
-              alt="Traditional Chinese Medicine"
+              src={metalNeedles}
+              alt="Set of metal acupuncture needles in a case"
               borderRadius="lg"
               sx={{
                 objectFit: "cover",

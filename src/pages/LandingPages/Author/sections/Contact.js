@@ -1,7 +1,13 @@
 // @mui material components
 import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
-import { useState } from "react";
+
+// @mui icons
+import EmailIcon from "@mui/icons-material/Email";
+import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import GitHubIcon from "@mui/icons-material/GitHub";
+import InstagramIcon from "@mui/icons-material/Instagram";
+import PlaceIcon from "@mui/icons-material/Place";
 
 // Material Kit 2 React components
 import MKBox from "components/MKBox";
@@ -13,22 +19,6 @@ import MKTypography from "components/MKTypography";
 import bgImage from "assets/images/cardImage.jpg";
 
 function Contact() {
-  const [isClicked, setIsClicked] = useState(false);
-
-  const handleClick = () => {
-    if (!isClicked) {
-      setIsClicked(true);
-
-      alert(
-        "Since this website is built within 2.5 month, the backend is not yet completed :( Hopefully I can finish it in the future :)"
-      );
-
-      setTimeout(() => {
-        setIsClicked(false);
-      }, 3000);
-    }
-  };
-
   return (
     <MKBox component="section" py={{ xs: 0, lg: 6 }}>
       <Container>
@@ -72,12 +62,11 @@ function Contact() {
                       Contact Information
                     </MKTypography>
                     <MKTypography variant="body2" color="white" opacity={0.8} mb={3}>
-                      Fill in the form to get in touch with me. I will get back to you as soon as
-                      possible :D
+                      This site has been archived, so the contact form is no longer active.
                     </MKTypography>
                     <MKBox display="flex" color="white" p={1}>
                       <MKTypography variant="button" color="white">
-                        <i className="fas fa-envelope" />
+                        <EmailIcon />
                       </MKTypography>
                       <MKTypography
                         component="span"
@@ -92,7 +81,7 @@ function Contact() {
                     </MKBox>
                     <MKBox display="flex" color="white" p={1}>
                       <MKTypography variant="button" color="white">
-                        <i className="fas fa-map-marker-alt" />
+                        <PlaceIcon />
                       </MKTypography>
                       <MKTypography
                         component="span"
@@ -114,7 +103,7 @@ function Contact() {
                         href="mailto:b11315015@mail.ntust.edu.tw"
                         target="_blank"
                       >
-                        <i className="far fa-envelope" style={{ fontSize: "1.25rem" }} />
+                        <EmailOutlinedIcon titleAccess="Email" />
                       </MKButton>
                       <MKButton
                         variant="text"
@@ -124,34 +113,33 @@ function Contact() {
                         href="https://www.instagram.com/stanleyowennn/"
                         target="_blank"
                       >
-                        <i className="fab fa-instagram" style={{ fontSize: "1.25rem" }} />
+                        <InstagramIcon titleAccess="Instagram" />
                       </MKButton>
                       <MKButton
                         variant="text"
                         color="white"
                         size="large"
                         iconOnly
-                        href="
-                        https://github.com/stanleyowen"
+                        href="https://github.com/stanleyowen"
                         target="_blank"
                       >
-                        <i className="fab fa-github" style={{ fontSize: "1.25rem" }} />
+                        <GitHubIcon titleAccess="GitHub" />
                       </MKButton>
                     </MKBox>
                   </MKBox>
                 </MKBox>
               </Grid>
               <Grid item xs={12} lg={7}>
-                <MKBox component="form" p={2} method="post">
+                <MKBox component="form" p={2}>
                   <MKBox px={3} py={{ xs: 2, sm: 6 }}>
                     <MKTypography variant="h2" mb={1}>
                       Say Hi 👋
                     </MKTypography>
                     <MKTypography variant="body1" color="text" mb={2}>
-                      Feel free to drop any message or question!
+                      Since this site has been archived, sending messages has been disabled.
                     </MKTypography>
                   </MKBox>
-                  <MKBox pt={0.5} pb={3} px={3}>
+                  <MKBox component="fieldset" disabled border="none" pt={0.5} pb={3} px={3}>
                     <Grid container>
                       <Grid item xs={12} pr={1} mb={6}>
                         <MKInput
@@ -192,13 +180,8 @@ function Contact() {
                       textAlign="right"
                       ml="auto"
                     >
-                      <MKButton
-                        variant="gradient"
-                        color="info"
-                        onClick={handleClick}
-                        disabled={isClicked}
-                      >
-                        Send Message
+                      <MKButton variant="gradient" color="info" disabled>
+                        Sending Disabled
                       </MKButton>
                     </Grid>
                   </MKBox>

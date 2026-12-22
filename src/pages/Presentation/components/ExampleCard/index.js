@@ -8,7 +8,7 @@ import Tooltip from "@mui/material/Tooltip";
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 
-function ExampleCard({ image, name, count, pro, ...rest }) {
+function ExampleCard({ image, imagePosition, name, count, pro, ...rest }) {
   const imageTemplate = (
     <MKBox
       bgColor="white"
@@ -61,6 +61,7 @@ function ExampleCard({ image, name, count, pro, ...rest }) {
         height="200px" // Set a fixed height for all images
         my="auto"
         sx={{
+          objectPosition: imagePosition,
           objectFit: "cover", // Ensures the image fills the container while maintaining its aspect ratio
         }}
         opacity={pro ? 0.6 : 1}
@@ -97,6 +98,7 @@ function ExampleCard({ image, name, count, pro, ...rest }) {
 
 // Setting default props for the ExampleCard
 ExampleCard.defaultProps = {
+  imagePosition: "center",
   name: "",
   count: 0,
   pro: false,
@@ -105,6 +107,7 @@ ExampleCard.defaultProps = {
 // Typechecking props for the ExampleCard
 ExampleCard.propTypes = {
   image: PropTypes.string.isRequired,
+  imagePosition: PropTypes.string,
   name: PropTypes.string,
   count: PropTypes.number,
   pro: PropTypes.bool,

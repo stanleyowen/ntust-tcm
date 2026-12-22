@@ -4,6 +4,11 @@ import Grid from "@mui/material/Grid";
 import Stack from "@mui/material/Stack";
 import { Link as ExternalLink } from "@mui/material";
 
+// @mui icons
+import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
+import InstagramIcon from "@mui/icons-material/Instagram";
+import GitHubIcon from "@mui/icons-material/GitHub";
+
 // Material Kit 2 React components
 import { Link } from "react-router-dom";
 import MKBox from "components/MKBox";
@@ -92,7 +97,7 @@ function Footer() {
               opacity={0.5}
               mr={3}
             >
-              <i className="far fa-envelope" />
+              <EmailOutlinedIcon titleAccess="Email" />
             </MKTypography>
 
             <MKTypography
@@ -105,7 +110,7 @@ function Footer() {
               opacity={0.5}
               mr={3}
             >
-              <i className="fab fa-instagram" />
+              <InstagramIcon titleAccess="Instagram" />
             </MKTypography>
 
             <MKTypography
@@ -117,7 +122,7 @@ function Footer() {
               color="dark"
               opacity={0.5}
             >
-              <i className="fab fa-github" />
+              <GitHubIcon titleAccess="GitHub" />
             </MKTypography>
           </Grid>
         </Grid>

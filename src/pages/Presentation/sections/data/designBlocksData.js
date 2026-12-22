@@ -1,3 +1,8 @@
+// Images
+import introImage from "assets/images/tcm-herb-drawers.jpg";
+import febrileDiseaseImage from "assets/images/zhang-zhongjing.jpg";
+import materiaMedicaImage from "assets/images/shennong.jpg";
+
 export default [
   {
     title: "History of Traditional Chinese Medicine",
@@ -5,7 +10,7 @@ export default [
       "Explore the fascinating journey of Traditional Chinese Medicine, from its ancient origins to its profound influence on modern healthcare practices.",
     items: [
       {
-        image: `https://nationaleczema.org/wp-content/uploads/2020/07/shutterstock_173985155.jpg`,
+        image: introImage,
         name: "Introduction to Traditional Chinese Medicine",
         route: "/pages/landing-pages/history",
       },
@@ -42,12 +47,14 @@ export default [
         route: "/sections/medical-books/the-classic-of-nan-ching",
       },
       {
-        image: `https://lh6.googleusercontent.com/proxy/MTs4hPAhs5NSsi1Ycz-osuQQIYzvLS16K_E8BcKcfHMwDsGhl2lAhPueCVVmwhepIvt_Gi9BFd_CjZAdra_o40mqN-n7ZMT_ggVXowt5HpNmE_GSOPef9qO68Sm6wgLkkmRiln3FW9IK3DUbE91CrkbsmLHhQbLdu8oYmciUzkcdhaIrToKvPxlF9mkSt-q4z9hP7ZW6mkqBpX6jiUDC6N1-u7DycPnMNWqcuqaqpBBArovgyXiJuONS5g`,
+        image: febrileDiseaseImage,
+        imagePosition: "50% 35%",
         name: "Treatise on Feverile Disease Caused by Cold",
         route: "/sections/medical-books/treatise-on-feberile-disease-caused-by-cold",
       },
       {
-        image: `https://www.iso.org/files/live/sites/isoorg/files/news/News_archive/2018/08/Ref2319/Ref2319.jpg/thumbnails/800x600`,
+        image: materiaMedicaImage,
+        imagePosition: "50% 30%",
         name: "Shennong's Materia Medica",
         route: "/sections/medical-books/shennongs-materia-medica",
       },
