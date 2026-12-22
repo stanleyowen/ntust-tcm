@@ -8,12 +8,12 @@ import Icon from "@mui/material/Icon";
 // Material Kit 2 React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
+import acupunctureTreatmentImg from "assets/images/external/acupuncture-treatment.jpg";
+import moxibustionConesImg from "assets/images/external/moxibustion-cones.jpg";
 
 function RelatedBlogs() {
-  const moxibustionImage =
-    "https://cdn.britannica.com/27/199927-050-85B901E3/moxibustion-cones-moxa-treatment-points-top-needles.jpg";
-  const acupunctureImage =
-    "https://media.allure.com/photos/5e909f76e3986e0008731c3b/16:9/w_2240,c_limit/acupuncture.jpg";
+  const moxibustionImage = moxibustionConesImg;
+  const acupunctureImage = acupunctureTreatmentImg;
 
   return (
     <>

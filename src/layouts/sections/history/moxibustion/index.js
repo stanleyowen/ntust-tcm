@@ -8,6 +8,9 @@ import Container from "@mui/material/Container";
 // Material Kit 2 React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
+import moxibustionConesImg from "assets/images/external/moxibustion-cones.jpg";
+import prehistoricBonfireImg from "assets/images/external/prehistoric-bonfire.jpg";
+import moxibustionStudyFigureImg from "assets/images/external/moxibustion-study-figure.jpg";
 
 function Features() {
   return (
@@ -25,7 +28,7 @@ function Features() {
 
           <MKBox
             component="img"
-            src="https://cdn.britannica.com/27/199927-050-85B901E3/moxibustion-cones-moxa-treatment-points-top-needles.jpg"
+            src={moxibustionConesImg}
             alt="Traditional Chinese Medicine"
             borderRadius="lg"
             width="100%"
@@ -46,7 +49,7 @@ function Features() {
 
           <MKBox
             component="img"
-            src="https://media.istockphoto.com/id/1194512789/photo/neanderthal-or-homo-sapiens-family-cooking-animal-meat-over-bonfire-and-then-eating-it-tribe.jpg?s=612x612&w=0&k=20&c=-HUACskmDwnRH5HoVTr3IN4p09NREe9nOvfqdsTgoVk="
+            src={prehistoricBonfireImg}
             alt="Traditional Chinese Medicine"
             borderRadius="lg"
             width="100%"
@@ -126,7 +129,7 @@ function Features() {
 
             <MKBox
               component="img"
-              src="https://www.jrheum.org/content/jrheum/48/6/924/F2.large.jpg"
+              src={moxibustionStudyFigureImg}
               alt="Traditional Chinese Medicine"
               borderRadius="lg"
               width="100%"

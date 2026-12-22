@@ -8,6 +8,10 @@ import Container from "@mui/material/Container";
 // Material Kit 2 React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
+import bookCover1Img from "assets/images/external/book-cover-1.jpg";
+import bookCover2Img from "assets/images/external/book-cover-2.jpg";
+import bookCover3Img from "assets/images/external/book-cover-3.jpg";
+import bookCover4Img from "assets/images/external/book-cover-4.jpg";
 
 function Navbars() {
   return (
@@ -22,7 +26,7 @@ function Navbars() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/81AKWccxFoL.jpg"
+              src={bookCover1Img}
               alt="The Yellow Emperor's Inner Classic"
               borderRadius="lg"
               width="25%"
@@ -30,7 +34,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/61YWTMa5++L._AC_UF1000,1000_QL80_.jpg"
+              src={bookCover2Img}
               alt="The Classic of Nan-Ching"
               borderRadius="lg"
               width="25%"
@@ -38,7 +42,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/51-7m2ttCYL._SY445_SX342_PQ46_.jpg"
+              src={bookCover3Img}
               alt="Treatise on feberile disease caused by Cold"
               borderRadius="lg"
               width="25%"
@@ -46,7 +50,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/51KSpFaI2mL._SY445_SX342_PQ46_.jpg"
+              src={bookCover4Img}
               alt="Shennong's Materia Medica"
               borderRadius="lg"
               width="25%"

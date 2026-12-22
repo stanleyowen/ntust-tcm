@@ -11,6 +11,8 @@ import MKTypography from "components/MKTypography";
 
 // Material Kit 2 React examples
 import AcupuntureImage from "assets/images/acupunture.png";
+import acupunctureTreatmentImg from "assets/images/external/acupuncture-treatment.jpg";
+import acupunctureStudyFigureImg from "assets/images/external/acupuncture-study-figure.jpg";
 
 function Features() {
   return (
@@ -28,7 +30,7 @@ function Features() {
 
           <MKBox
             component="img"
-            src="https://media.allure.com/photos/5e909f76e3986e0008731c3b/16:9/w_2240,c_limit/acupuncture.jpg"
+            src={acupunctureTreatmentImg}
             alt="Traditional Chinese Medicine"
             borderRadius="lg"
             width="100%"
@@ -109,7 +111,7 @@ function Features() {
 
               <MKBox
                 component="img"
-                src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-017-18870-1/MediaObjects/41598_2017_18870_Fig5_HTML.jpg"
+                src={acupunctureStudyFigureImg}
                 alt="Traditional Chinese Medicine"
                 borderRadius="lg"
                 width="100%"

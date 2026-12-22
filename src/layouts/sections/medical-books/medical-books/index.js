@@ -11,14 +11,18 @@ import Icon from "@mui/material/Icon";
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 import firstImage from "assets/images/huangdi-neijing.jpg";
+import bookCover1Img from "assets/images/external/book-cover-1.jpg";
+import bookCover2Img from "assets/images/external/book-cover-2.jpg";
+import bookCover3Img from "assets/images/external/book-cover-3.jpg";
+import bookCover4Img from "assets/images/external/book-cover-4.jpg";
+import chineseMedicineHerbsImg from "assets/images/external/chinese-medicine-herbs.jpg";
+import herbsInBasketImg from "assets/images/external/herbs-in-basket.jpg";
+import researchCollectionHeroImg from "assets/images/external/research-collection-hero.png";
 
 function Navbars() {
-  const secondImage =
-    "https://www.cgu.edu/wp-content/uploads/2014/12/CISAT-traditional-chinese-medicine5.jpg";
-  const thirdImage =
-    "https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/10/chinese_herbs_in_wooden_basket-1296x728-header-1296x729.jpg";
-  const forthImage =
-    "https://media.springernature.com/w580h326/nature-cms/uploads/collections/hero_image_of_collection_page-747354b5e519e25b6814a6164198efa8.png";
+  const secondImage = chineseMedicineHerbsImg;
+  const thirdImage = herbsInBasketImg;
+  const forthImage = researchCollectionHeroImg;
 
   return (
     <BaseLayout breadcrumb={[{ label: "Medical Books" }]}>
@@ -33,7 +37,7 @@ function Navbars() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/81AKWccxFoL.jpg"
+              src={bookCover1Img}
               alt="The Yellow Emperor's Inner Classic"
               borderRadius="lg"
               width="25%"
@@ -42,7 +46,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/61YWTMa5++L._AC_UF1000,1000_QL80_.jpg"
+              src={bookCover2Img}
               alt="The Classic of Nan-Ching"
               borderRadius="lg"
               width="25%"
@@ -51,7 +55,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/51-7m2ttCYL._SY445_SX342_PQ46_.jpg"
+              src={bookCover3Img}
               alt="Treatise on feberile disease caused by Cold"
               borderRadius="lg"
               width="25%"
@@ -60,7 +64,7 @@ function Navbars() {
             />
             <MKBox
               component="img"
-              src="https://m.media-amazon.com/images/I/51KSpFaI2mL._SY445_SX342_PQ46_.jpg"
+              src={bookCover4Img}
               alt="Shennong's Materia Medica"
               borderRadius="lg"
               width="25%"

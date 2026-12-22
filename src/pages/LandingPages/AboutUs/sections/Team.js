@@ -5,6 +5,8 @@ import Grid from "@mui/material/Grid";
 // Material Kit 2 React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
+import bookScannerImg from "assets/images/external/book-scanner.png";
+import naturalLanguageProcessingImg from "assets/images/external/natural-language-processing.png";
 
 function Team() {
   return (
@@ -33,7 +35,7 @@ function Team() {
 
           <MKBox
             component="img"
-            src="https://largeformatscanners.com/wp-content/uploads/2024/03/BE5-V3A_RENDER_DIAGONAL_BOOK_UP.png"
+            src={bookScannerImg}
             alt="Traditional Chinese Medicine"
             borderRadius="lg"
             width="50%"
@@ -43,7 +45,7 @@ function Team() {
           />
           <MKBox
             component="img"
-            src="https://capacity.com/wp-content/uploads/2021/01/Natural-language-processing-1024x532.png"
+            src={naturalLanguageProcessingImg}
             alt="Traditional Chinese Medicine"
             borderRadius="lg"
             width="50%"

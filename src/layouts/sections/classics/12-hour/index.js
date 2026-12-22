@@ -9,6 +9,7 @@ import { useState } from "react";
 import { PieChart, Pie, Cell, Tooltip } from "recharts";
 import Grid from "@mui/material/Grid";
 import Container from "@mui/material/Container";
+import biologicalClockImg from "assets/images/external/biological-clock.jpg";
 
 function LifeNourishingChart() {
   const [hoveredSection, setHoveredSection] = useState(null);
@@ -183,7 +184,7 @@ function LifeNourishingChart() {
               <Grid item xs={12} display="flex" justifyContent="center">
                 <MKBox
                   component="img"
-                  src="https://img.freepik.com/premium-vector/internal-biological-clock-healthy-lifestyle-woman-routine-girl-night-daytime-flat-vector-illustration-circadian-rhythms-timezone-concept-banner-website-design-landing-web-page_179970-7529.jpg"
+                  src={biologicalClockImg}
                   alt="Traditional Chinese Medicine"
                   borderRadius="lg"
                   mb={3}

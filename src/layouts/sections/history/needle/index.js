@@ -14,6 +14,9 @@ import Chip from "assets/images/chip.webp";
 // Images
 import ancientNeedles from "assets/images/nine-ancient-needles.jpg";
 import metalNeedles from "assets/images/metal-acupuncture-needles.jpg";
+import boneSewingNeedlesImg from "assets/images/external/bone-sewing-needles.jpg";
+import neolithicStoneToolsImg from "assets/images/external/neolithic-stone-tools.jpg";
+import ironNeedlesImg from "assets/images/external/iron-needles.jpg";
 
 function Features() {
   return (
@@ -32,7 +35,7 @@ function Features() {
 
             <MKBox
               component="img"
-              src="https://www.sapiens.org/app/uploads/2019/01/01-Sewing-Needles_Adjusted_Compressed.jpg"
+              src={boneSewingNeedlesImg}
               alt="Traditional Chinese Medicine"
               borderRadius="lg"
               width="100%"
@@ -53,7 +56,7 @@ function Features() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://www.science.org/cms/10.1126/sciadv.aay4573/asset/5ec572b6-321b-418c-80e6-d3929ed87de2/assets/graphic/aay4573-f6.jpeg"
+              src={neolithicStoneToolsImg}
               alt="Traditional Chinese Medicine"
               borderRadius="lg"
               width="60%"
@@ -109,7 +112,7 @@ function Features() {
           <Grid item>
             <MKBox
               component="img"
-              src="https://rukminim2.flixcart.com/image/850/1000/js4yljk0/needle/p/v/f/emb254c-embroiderymaterial-original-imafdqxbyjgtpyft.jpeg?q=20&crop=false"
+              src={ironNeedlesImg}
               alt="Traditional Chinese Medicine"
               borderRadius="lg"
               sx={{

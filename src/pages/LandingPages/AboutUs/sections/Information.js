@@ -8,6 +8,7 @@ import MKTypography from "components/MKTypography";
 
 // Material Kit 2 React examples
 import DefaultInfoCard from "examples/Cards/InfoCards/DefaultInfoCard";
+import chineseMedicineBannerImg from "assets/images/external/chinese-medicine-banner.jpg";
 
 function Information() {
   return (
@@ -78,7 +79,7 @@ function Information() {
 
             <MKBox
               component="img"
-              src="https://www.ctnaturalhealth.com/wp-content/uploads/2019/04/chineseMedicine.jpg"
+              src={chineseMedicineBannerImg}
               alt="Traditional Chinese Medicine"
               borderRadius="lg"
               width="100%"

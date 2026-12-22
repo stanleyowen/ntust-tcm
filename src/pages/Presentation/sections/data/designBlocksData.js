@@ -2,6 +2,12 @@
 import introImage from "assets/images/tcm-herb-drawers.jpg";
 import febrileDiseaseImage from "assets/images/zhang-zhongjing.jpg";
 import materiaMedicaImage from "assets/images/shennong.jpg";
+import boneSewingNeedlesImg from "assets/images/external/bone-sewing-needles.jpg";
+import moxibustionTreatmentImg from "assets/images/external/moxibustion-treatment.jpg";
+import bambooBookImg from "assets/images/external/bamboo-book.jpg";
+import yellowEmperorInnerCanonImg from "assets/images/external/yellow-emperor-inner-canon.jpg";
+import nanChingShenImg from "assets/images/external/nan-ching-shen.png";
+import lifeWheelImg from "assets/images/external/life-wheel.jpg";
 
 export default [
   {
@@ -15,12 +21,12 @@ export default [
         route: "/pages/landing-pages/history",
       },
       {
-        image: `https://healthworksregina.com/wp-content/uploads/2023/02/pexels-chinese-medicine-podcast-podcast-8139405-optimized.jpg`,
+        image: moxibustionTreatmentImg,
         name: "The Origin of Moxibustion",
         route: "/sections/history/moxibustion",
       },
       {
-        image: `https://www.sapiens.org/app/uploads/2019/01/01-Sewing-Needles_Adjusted_Compressed.jpg`,
+        image: boneSewingNeedlesImg,
         name: "History of Needle Material",
         route: "/sections/history/needles",
       },
@@ -32,17 +38,17 @@ export default [
       "Delve into the wisdom of ancient medical texts that have shaped Traditional Chinese Medicine for centuries, offering insights into holistic healing and natural remedies.",
     items: [
       {
-        image: `https://pepchina.com/wp-content/uploads/2022/11/Bamboo-book-001.jpg`,
+        image: bambooBookImg,
         name: "Introduction to Medical Books",
         route: "/sections/medical-books",
       },
       {
-        image: `https://pepchina.com/wp-content/uploads/2022/11/The-Yellow-Emperors-Inner-Canon.jpg`,
+        image: yellowEmperorInnerCanonImg,
         name: "The Yellow Emperor's Inner Classic",
         route: "/sections/medical-books/the-yellow-emperors-inner-classic",
       },
       {
-        image: `https://vtwp-media.s3-accelerate.amazonaws.com/2019/10/Concept-of-_Shen_-in-Traditional-Chinese-Medicine-0-7-screenshot-e1571147390265.png`,
+        image: nanChingShenImg,
         name: "The Classic of Nan-Ching",
         route: "/sections/medical-books/the-classic-of-nan-ching",
       },
@@ -66,7 +72,7 @@ export default [
       "Uncover the timeless classics of Traditional Chinese Medicine, revealing the secrets of life balance, energy flow, and the art of living in harmony with nature.",
     items: [
       {
-        image: `https://namhs.com/wp-content/uploads/2023/05/life-wheel-MAIN-1024x320.jpg`,
+        image: lifeWheelImg,
         name: "Life Nourishing in 12 Two-Hour Periods",
         route: "/sections/navigation/pagination",
       },
